@@ -3,17 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <title>DrujeCraft</title>
+    <style>
+        body {
+            background: #202820;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            background: #303c30;
+            padding: 20px;
+            border-radius: 12px;
+            width: 400px;
+        }
+        img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+    </style>
 </head>
-<body style="background: #202820; color: white; font-family: Arial; text-align: center;">
+<body>
     <h1>DrujeCraft</h1>
     <p>Minecraft-сервер с мини-играми</p>
 
-    <h2>GunGame</h2>
-    <img src="img/gungame.png" width="350" alt="Карта GunGame">
-    <p>Динамичные матчи и прогрессия.</p>
+    <div class="container">
+        <div class="card">
+            <h2>GunGame</h2>
+            <img src="img/gungame.png" alt="Карта GunGame">
+            <p>Динамичные матчи и прогрессия.</p>
+        </div>
 
-    <h2>Профиль игрока</h2>
-    <img src="img/profile.png" width="350" alt="Профиль игрока">
-    <p>Глобальные уровни и награды за прокачку.</p>
+        <div class="card">
+            <h2>Профиль игрока</h2>
+            <img src="img/profile.png" alt="Профиль игрока">
+            <p>Глобальные уровни и награды за прокачку.</p>
+        </div>
+
+        <div class="card">
+            <h2>Шерлок Гусь</h2>
+            <img src="img/sherlock.jpg" alt="Шерлок Гусь">
+            <p>Интерактивный NPC в лобби DrujeCraft.</p>
+        </div>
+    </div>
 </body>
 </html>
